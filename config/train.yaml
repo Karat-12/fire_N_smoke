@@ -1,0 +1,13 @@
+data: config/dataset.yaml
+model: yolo11n.pt
+epochs: 100
+batch: 8
+imgsz: 640
+device: auto
+workers: 2
+patience: 20
+cache: disk
+amp: true
+save_dir: outputs/runs
+run_name: yolo11n
+resume: false

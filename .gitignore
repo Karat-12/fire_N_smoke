@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+dataset/
+outputs/
+*.zip
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.pt
+!models/
+!models/best.pt
